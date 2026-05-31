@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LabX IPS - Uang dan Lembaga Keuangan</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5fff6;
+color:#333;
+}
+
+:root{
+--primary:#1B5E20;
+--secondary:#2E7D32;
+--accent:#FFC107;
+--light:#E8F5E9;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:white;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:var(--primary);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#1B5E20,#4CAF50);
+color:white;
+}
+
+.hero-content{
+max-width:800px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:var(--accent);
+color:black;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+}
+
+/* SECTION */
+
+section{
+padding:90px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+color:var(--primary);
+margin-bottom:50px;
+}
+
+/* CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:var(--primary);
+margin-bottom:15px;
+}
+
+/* SIMULASI */
+
+.simulator{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+input{
+width:100%;
+padding:12px;
+margin:8px 0;
+border:1px solid #ddd;
+border-radius:10px;
+}
+
+button{
+background:var(--primary);
+color:white;
+padding:12px 20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin-top:10px;
+}
+
+/* QUIZ */
+
+.quiz-box{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+.option{
+display:block;
+margin:10px 0;
+padding:10px;
+background:var(--light);
+border-radius:10px;
+cursor:pointer;
+}
+
+footer{
+background:var(--primary);
+color:white;
+padding:30px;
+text-align:center;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">💰 LabX IPS</div>
+
+<ul>
+<li><a href="#materi">Materi</a></li>
+<li><a href="#praktikum">Praktikum</a></li>
+<li><a href="#quiz">Quiz</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>LabX IPS</h1>
+
+<p>
+Eksplorasi Uang dan Lembaga Keuangan Kelas IX
+dengan pengalaman belajar yang interaktif,
+kontekstual, dan menyenangkan.
+</p>
+
+<a href="#materi" class="btn">
+Mulai Belajar
+</a>
+
+</div>
+
+</section>
+
+<section id="materi">
+
+<h2 class="section-title">
+📘 Materi Pembelajaran
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>💰 Konsep Uang</h3>
+
+<p>
+Uang adalah alat tukar yang diterima secara umum
+untuk melakukan transaksi ekonomi.
+Uang mempermudah kegiatan ekonomi dan
+menggantikan sistem barter.
+</p>
+
+</div>
+
+<div class="card">
+<h3>🏦 Lembaga Keuangan</h3>
+
+<p>
+Lembaga keuangan berfungsi menghimpun
+dan menyalurkan dana kepada masyarakat.
+Contohnya bank, koperasi, asuransi, dan pegadaian.
+</p>
+
+</div>
+
+<div class="card">
+<h3>🔄 Sistem Pembayaran</h3>
+
+<p>
+Sistem pembayaran adalah mekanisme yang digunakan
+untuk melakukan transaksi baik tunai maupun non-tunai.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="praktikum">
+
+<h2 class="section-title">
+🧪 Praktikum LabX
+</h2>
+
+<div class="simulator">
+
+<h3>Simulasi Pengelolaan Uang Saku</h3>
+
+<p>
+Masukkan rencana pengeluaranmu:
+</p>
+
+<input type="number" id="makan" placeholder="Makan">
+
+<input type="number" id="transport" placeholder="Transportasi">
+
+<input type="number" id="tabungan" placeholder="Tabungan">
+
+<input type="number" id="hiburan" placeholder="Hiburan">
+
+<button onclick="hitung()">
+Hitung Total
+</button>
+
+<h3 id="hasil" style="margin-top:20px;"></h3>
+
+</div>
+
+</section>
+
+<section id="quiz">
+
+<h2 class="section-title">
+🎮 Quiz Interaktif
+</h2>
+
+<div class="quiz-box">
+
+<h3>
+Apa fungsi utama uang?
+</h3>
+
+<label class="option">
+<input type="radio" name="q1" value="0">
+Sebagai alat hiburan
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="1">
+Sebagai alat tukar
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="0">
+Sebagai alat olahraga
+</label>
+
+<button onclick="cekQuiz()">
+Periksa Jawaban
+</button>
+
+<h3 id="quizResult" style="margin-top:20px;"></h3>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>LabX IPS</h3>
+
+<p>
+Laboratorium Virtual IPS - Uang dan Lembaga Keuangan
+</p>
+
+<p>
+© 2026
+</p>
+
+</footer>
+
+<script>
+
+function hitung(){
+
+let makan =
+Number(document.getElementById('makan').value);
+
+let transport =
+Number(document.getElementById('transport').value);
+
+let tabungan =
+Number(document.getElementById('tabungan').value);
+
+let hiburan =
+Number(document.getElementById('hiburan').value);
+
+let total =
+makan + transport + tabungan + hiburan;
+
+document.getElementById('hasil').innerHTML =
+"Total Pengeluaran: Rp " +
+total.toLocaleString('id-ID');
+
+}
+
+function cekQuiz(){
+
+let jawaban =
+document.querySelector('input[name="q1"]:checked');
+
+if(!jawaban){
+
+alert("Pilih jawaban terlebih dahulu!");
+
+return;
+
+}
+
+if(jawaban.value == "1"){
+
+document.getElementById('quizResult').innerHTML =
+"✅ Benar! Fungsi utama uang adalah sebagai alat tukar.";
+
+}else{
+
+document.getElementById('quizResult').innerHTML =
+"❌ Jawaban kurang tepat. Coba pelajari kembali materi.";
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
